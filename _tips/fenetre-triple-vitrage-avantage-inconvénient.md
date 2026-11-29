@@ -1,7 +1,7 @@
 ---
 title: Fenetre Triple Vitrage Avantage Inconvénient
-date: 2026-11-28
-last_updated: 2026-11-28
+date: 2026-11-29
+last_updated: 2026-11-29
 wordcount: 11
 robots: noindex
 ---
