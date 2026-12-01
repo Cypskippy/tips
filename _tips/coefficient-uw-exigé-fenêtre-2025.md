@@ -1,7 +1,7 @@
 ---
 title: Coefficient Uw Exigé Fenêtre 2025
-date: 2026-11-30
-last_updated: 2026-11-30
+date: 2026-12-01
+last_updated: 2026-12-01
 wordcount: 11
 robots: noindex
 ---
