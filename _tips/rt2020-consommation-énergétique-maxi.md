@@ -1,7 +1,7 @@
 ---
 title: Rt2020 Consommation Énergétique Maxi
-date: 2026-12-01
-last_updated: 2026-12-01
+date: 2026-12-03
+last_updated: 2026-12-03
 wordcount: 10
 robots: noindex
 ---

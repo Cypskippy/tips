@@ -1,7 +1,7 @@
 ---
 title: Prime Poêle À Bois Flamme Verte 2025
-date: 2026-12-01
-last_updated: 2026-12-01
+date: 2026-12-03
+last_updated: 2026-12-03
 wordcount: 13
 robots: noindex
 ---
