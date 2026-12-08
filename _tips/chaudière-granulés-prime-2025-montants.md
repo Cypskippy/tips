@@ -1,7 +1,7 @@
 ---
 title: Chaudière Granulés Prime 2025 Montants
-date: 2026-12-07
-last_updated: 2026-12-07
+date: 2026-12-08
+last_updated: 2026-12-08
 wordcount: 11
 robots: noindex
 ---
