@@ -1,7 +1,7 @@
 ---
 title: Rentabilité Panneau Solaire Autoconsommation 3Kw
-date: 2026-12-09
-last_updated: 2026-12-09
+date: 2026-12-10
+last_updated: 2026-12-10
 wordcount: 11
 robots: noindex
 ---
