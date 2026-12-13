@@ -1,7 +1,7 @@
 ---
 title: Isolation Intérieure Mur Brique 2025
-date: 2026-12-12
-last_updated: 2026-12-12
+date: 2026-12-13
+last_updated: 2026-12-13
 wordcount: 11
 robots: noindex
 ---
