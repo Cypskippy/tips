@@ -1,7 +1,7 @@
 ---
 title: Réglementation Résistance Thermique Rénovation 2025
-date: 2026-12-13
-last_updated: 2026-12-13
+date: 2026-12-14
+last_updated: 2026-12-14
 wordcount: 11
 robots: noindex
 ---
