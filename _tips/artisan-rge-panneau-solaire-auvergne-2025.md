@@ -1,7 +1,7 @@
 ---
 title: Artisan Rge Panneau Solaire Auvergne 2025
-date: 2026-12-16
-last_updated: 2026-12-16
+date: 2026-12-17
+last_updated: 2026-12-17
 wordcount: 12
 robots: noindex
 ---
