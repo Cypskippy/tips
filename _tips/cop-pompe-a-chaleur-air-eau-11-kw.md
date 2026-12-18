@@ -1,7 +1,7 @@
 ---
 title: Cop Pompe A Chaleur Air Eau 11 Kw
-date: 2026-12-17
-last_updated: 2026-12-17
+date: 2026-12-18
+last_updated: 2026-12-18
 wordcount: 14
 robots: noindex
 ---

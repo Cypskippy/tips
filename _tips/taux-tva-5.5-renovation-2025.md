@@ -1,7 +1,7 @@
 ---
 title: Taux Tva 5.5 Renovation 2025
-date: 2026-12-17
-last_updated: 2026-12-17
+date: 2026-12-18
+last_updated: 2026-12-18
 wordcount: 11
 robots: noindex
 ---
