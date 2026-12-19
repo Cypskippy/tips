@@ -1,7 +1,7 @@
 ---
 title: Eco Ptz Bouquet Travaux Simulateur 2025
-date: 2026-12-18
-last_updated: 2026-12-18
+date: 2026-12-19
+last_updated: 2026-12-19
 wordcount: 12
 robots: noindex
 ---
