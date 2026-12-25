@@ -1,7 +1,7 @@
 ---
 title: R Isolation Laine De Bois 145 Mm
-date: 2026-12-24
-last_updated: 2026-12-24
+date: 2026-12-25
+last_updated: 2026-12-25
 wordcount: 13
 robots: noindex
 ---
