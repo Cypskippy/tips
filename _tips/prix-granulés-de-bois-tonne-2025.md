@@ -1,7 +1,7 @@
 ---
 title: Prix Granulés De Bois Tonne 2025
-date: 2026-12-26
-last_updated: 2026-12-26
+date: 2026-12-27
+last_updated: 2026-12-27
 wordcount: 12
 robots: noindex
 ---
