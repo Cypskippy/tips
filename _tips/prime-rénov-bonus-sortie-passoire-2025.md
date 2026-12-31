@@ -1,7 +1,7 @@
 ---
 title: Prime Rénov Bonus Sortie Passoire 2025
-date: 2026-12-30
-last_updated: 2026-12-30
+date: 2026-12-31
+last_updated: 2026-12-31
 wordcount: 12
 robots: noindex
 ---

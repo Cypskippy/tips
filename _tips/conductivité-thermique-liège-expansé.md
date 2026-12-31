@@ -1,7 +1,7 @@
 ---
 title: Conductivité Thermique Liège Expansé
-date: 2026-12-30
-last_updated: 2026-12-30
+date: 2026-12-31
+last_updated: 2026-12-31
 wordcount: 10
 robots: noindex
 ---
