@@ -1,7 +1,7 @@
 ---
 title: Vmi Ventilation Mecanique Insuflée Avis 2025
-date: 2026-12-31
-last_updated: 2026-12-31
+date: 2027-01-01
+last_updated: 2027-01-01
 wordcount: 12
 robots: noindex
 ---
